@@ -1,0 +1,9 @@
+services:
+  dbt:
+    build: .
+    container_name: dbt-demo
+    volumes:
+      - ./target:/usr/app/dbt/target
+      - ./logs:/usr/app/dbt/logs
+    ports:
+      - "8080:8080"

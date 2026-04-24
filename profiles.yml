@@ -1,0 +1,7 @@
+dataprix_demo:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dataprix_demo.duckdb
+      threads: 4
